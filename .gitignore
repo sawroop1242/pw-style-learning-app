@@ -9,3 +9,6 @@ staticfiles/
 
 # Dev-only check dependencies (tools/checks)
 node_modules/
+
+# Output of tools/checks/screens.js (regenerate against a seeded server)
+tools/checks/screens-report.json
